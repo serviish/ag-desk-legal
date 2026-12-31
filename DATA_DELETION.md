@@ -3,7 +3,7 @@
 **App Name:** AG Desk (`dev.aashishgahlawat.desk`)  
 **Developer:** Ashish  
 **Contact / Grievance Email:** `serviishofficial@gmail.com`  
-**Last Updated:** December 30, 2026
+**Last Updated:** December 31, 2026
 
 AG Desk is an offline-first Android app with **no user accounts, no sign-up flow, and no developer-operated databases or cloud servers**. Because all primary data lives on your device (or inside your personal Google Drive only if you enable optional backup/sync), **you can delete your data directly at any time** using the steps below.
 
@@ -23,7 +23,7 @@ If you enabled optional Google Drive Backup & Sync (`drive.file` scope):
 3. Revoke AG Desk’s Google OAuth permission at **[myaccount.google.com/permissions](https://myaccount.google.com/permissions)**.
 
 ### 3. Delete Manually Exported Files
-Any files you manually exported outside the app (such as `.vault`, `.vaultdocs`, `.pdf`, `.csv`, `.xlsx`, `.docx`, `.md`, `.txt`, `.png`, `.svg`, `.mp4`, `.sql`, `.json`, `.grid.json`, or `.mdag*` files) remain under your control. Delete them using your device’s **Files** or **Gallery** app.
+Any files you manually exported outside the app (such as `.vault`, `.vaultdocs`, `.zip`, `.pdf`, `.csv`, `.xlsx`, `.docx`, `.md`, `.txt`, `.png`, `.svg`, `.mp4`, `.sql`, `.json`, `.grid.json`, or `.mdag*` files) remain under your control. Delete them using your device’s **Files** or **Gallery** app.
 
 ### 4. Request Deletion of Support Emails (If Any)
 If you previously emailed `serviishofficial@gmail.com` for support, privacy questions, or grievances, you may request deletion of that email thread by emailing **`serviishofficial@gmail.com`** with the subject **`Data Deletion Request — AG Desk`**. Requests are acknowledged within **24 hours** and resolved within **15 days**.
@@ -36,7 +36,7 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 | --- | --- | --- | --- |
 | **Notes, sheets, diary, drawings, flowcharts, expenses, Vault files & entries** | On your device only (protected sections encrypted with SQLCipher / AES-256-GCM) | In-app delete + empty Trash, **Clear storage**, or **Uninstall** | Kept only on your device until you delete it |
 | **Cached `app-config.json` status, revision & policy acceptance state** | On your device only (non-personal metadata) | **Clear storage** or **Uninstall** | Kept locally until overwritten or cleared |
-| **Temporary decrypted view cache (`cacheDir/secure_view_tmp/`)** | On your device (private app cache) | Automatically deleted on session lock, app startup, **Clear storage**, or **Uninstall** | Temporary (cleared automatically) |
+| **Temporary decrypted view & export cache (`cacheDir/secure_view_tmp/`)** | On your device (private app cache) | Deleted after export completes, on session lock, next app startup, **Clear storage**, or **Uninstall** | Temporary (if force-killed mid-operation, cleared on next launch or cache wipe) |
 | **Optional Google Drive backups** | Your personal Google Drive (`AG Desk` folder) | Disconnect in app + delete the `AG Desk` folder in Google Drive + revoke OAuth access | Controlled solely by you in Google Drive |
 | **Manually exported files** | Your device’s Files / Gallery / chosen location | Delete manually via Files or Gallery app | Controlled solely by you |
 | **Optional ML Kit receipt OCR SDK diagnostics** | Handled by Google (device info, app info, per-installation IDs for diagnostics/analytics — **not** images or recognized text) | Not stored by developer; cannot be deleted by developer; governed by [Google’s Privacy Policy](https://policies.google.com/privacy) | Per Google’s retention policies |
