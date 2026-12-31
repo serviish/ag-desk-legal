@@ -53,8 +53,8 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 ---
 
 ## Related Documents
-- **[Privacy Policy (v3)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
-- **[Terms and Conditions (v3)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
+- **[Privacy Policy (v4.0)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
+- **[Terms and Conditions (v4.0)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
 - **[AG Desk Legal Hub](https://serviish.github.io/ag-desk-legal/)**
 
 © 2026 Ashish. All rights reserved.

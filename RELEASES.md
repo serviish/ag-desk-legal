@@ -10,9 +10,40 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 
 | Version Name | Version Code | Release Date | Track | Status | Policy / Terms Version |
 | --- | --- | --- | --- | --- | --- |
-| **1.2 (Beta 3)** | `3` | December 31, 2026 | Internal Testing (Beta) | Current | `3` |
+| **1.3 (Beta 4)** | `4` | December 31, 2026 | Closed Testing (Beta) | Current | `4.0` |
+| **1.2 (Beta 3)** | `3` | December 31, 2026 | Internal Testing (Beta) | Superseded | `3` |
 | **1.1 (Beta 2)** | `2` | December 30, 2026 | Internal Testing (Beta) | Superseded | `2` |
 | **1.0 (Beta 1)** | `1` | December 30, 2026 | Internal Testing (Beta) | Superseded | `1` |
+
+---
+
+## Version 1.3 (Beta 4) — December 31, 2026
+
+- **Play Store Release Name:** `1.3 (Beta 4)`
+- **Version Name:** `1.3`
+- **Version Code:** `4`
+- **Track:** Closed Testing (Early-Access Beta)
+- **Policy / Terms Version:** `4.0`
+
+### Play Store Release Notes
+
+> Closed beta update (v1.3) based on tester feedback:
+>
+> - Nearby Share now uses a 6-digit pairing PIN before transfer starts
+> - Batch summary shows total size & file types on both devices
+> - New receiver toggles: Auto-accept all (default off) & Auto-rename conflicts
+> - Cleaner transfer view (hides nearby devices during transfer) with live file queue
+> - Generic progress/summary notifications (Started/Stopped, X/Y files)
+> - Presentation Mode upgrades: fullscreen, pointer, font scaling, slide order & per-question reveal
+> - Updated Privacy Policy and Terms & Conditions (Version 4.0)
+>
+> Feedback: serviishofficial@gmail.com.
+
+### Summary
+
+- Enhanced Nearby Share pairing flow, transfer view, and generic notifications.
+- Added interactive Presentation Mode controls.
+- Updated Privacy Policy and Terms & Conditions to **Version 4.0**.
 
 ---
 
