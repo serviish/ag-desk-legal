@@ -10,8 +10,38 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 
 | Version Name | Version Code | Release Date | Track | Status | Policy / Terms Version |
 | --- | --- | --- | --- | --- | --- |
-| **1.1 (Beta 2)** | `2` | December 30, 2026 | Internal Testing (Beta) | Current | `2` |
-| **1.0 (Beta 1)** | `1` | December 30, 2026 | Internal Testing (Beta) | Superseded | `1.0` |
+| **1.2 (Beta 3)** | `3` | December 31, 2026 | Internal Testing (Beta) | Current | `3` |
+| **1.1 (Beta 2)** | `2` | December 30, 2026 | Internal Testing (Beta) | Superseded | `2` |
+| **1.0 (Beta 1)** | `1` | December 30, 2026 | Internal Testing (Beta) | Superseded | `1` |
+
+---
+
+## Version 1.2 (Beta 3) — December 31, 2026
+
+- **Play Store Release Name:** `1.2 (Beta 3)`
+- **Version Name:** `1.2`
+- **Version Code:** `3`
+- **Track:** Internal Testing (Early-Access Beta)
+- **Policy / Terms Version:** `3`
+
+### Play Store Release Notes
+
+> Early-access beta update with stability and usability improvements:
+>
+> - Smoother layout, navigation, and scrolling across workspaces
+> - Cleaner Vault, Attachments, People, and One-Time Expense forms
+> - More generic One-Time Expense templates and custom attachment types
+> - Improved local activity log summaries and clearer security/backup notes
+> - Updated Privacy Policy and Terms & Conditions (Version 3)
+>
+> Please verify your backups and keep separate copies of important files before updating. Feedback: serviishofficial@gmail.com.
+
+### Summary
+
+- Layout, navigation, scrolling, and form usability updates.
+- Expanded generic templates, custom attachment types, and richer activity log summaries.
+- Clearer security, local-processing, and best-effort backup reminders.
+- Updated Privacy Policy and Terms & Conditions to **Version 3**.
 
 ---
 
@@ -22,17 +52,6 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 - **Version Code:** `2`
 - **Track:** Internal Testing (Early-Access Beta)
 - **Policy / Terms Version:** `2`
-
-### Play Store Release Notes
-
-> Early-access beta update with general improvements:
->
-> - Bug fixes and stability improvements
-> - Layout and usability refinements for smaller screens
-> - Clearer progress updates during file transfers
-> - Updated Privacy Policy and Terms & Conditions (Version 2)
->
-> Existing local data stays intact when updating. Feedback: serviishofficial@gmail.com.
 
 ### Summary
 
@@ -47,7 +66,7 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 - **Version Name:** `1.0`
 - **Version Code:** `1`
 - **Track:** Internal Testing (Early-Access Beta)
-- **Policy / Terms Version:** `1.0`
+- **Policy / Terms Version:** `1`
 
 ### Summary
 

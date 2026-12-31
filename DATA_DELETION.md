@@ -12,7 +12,7 @@ AG Desk is an offline-first Android app with **no user accounts, no sign-up flow
 ## How to Delete Your Data
 
 ### 1. Delete Data Stored on Your Device
-- **Delete specific items:** Delete notes, sheets, diary entries, drawings, expenses, Vault items, or secrets inside **AG Desk**, then empty **Trash** (if applicable).
+- **Delete specific items:** Delete notes, sheets, diary entries, drawings, expenses, or Vault files & entries inside **AG Desk**, then empty **Trash** (if applicable).
 - **Delete all local app data:** Open **Android Settings → Apps → AG Desk → Storage & cache → Clear storage**.
 - **Remove the app completely:** **Uninstall AG Desk** from your device. This deletes local app-sandbox databases, encrypted Vault/receipt files, preferences, and temporary view caches (subject to Android OS behavior).
 
@@ -34,7 +34,7 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 
 | Data Type | Where It Is Stored | How It Is Deleted | Retention Period |
 | --- | --- | --- | --- |
-| **Notes, sheets, diary, drawings, flowcharts, expenses, Vault & secrets** | On your device only (protected sections encrypted with SQLCipher / AES-256-GCM) | In-app delete + empty Trash, **Clear storage**, or **Uninstall** | Kept only on your device until you delete it |
+| **Notes, sheets, diary, drawings, flowcharts, expenses, Vault files & entries** | On your device only (protected sections encrypted with SQLCipher / AES-256-GCM) | In-app delete + empty Trash, **Clear storage**, or **Uninstall** | Kept only on your device until you delete it |
 | **Cached `app-config.json` status, revision & policy acceptance state** | On your device only (non-personal metadata) | **Clear storage** or **Uninstall** | Kept locally until overwritten or cleared |
 | **Temporary decrypted view cache (`cacheDir/secure_view_tmp/`)** | On your device (private app cache) | Automatically deleted on session lock, app startup, **Clear storage**, or **Uninstall** | Temporary (cleared automatically) |
 | **Optional Google Drive backups** | Your personal Google Drive (`AG Desk` folder) | Disconnect in app + delete the `AG Desk` folder in Google Drive + revoke OAuth access | Controlled solely by you in Google Drive |
@@ -53,8 +53,8 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 ---
 
 ## Related Documents
-- **[Privacy Policy (v2)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
-- **[Terms and Conditions (v2)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
+- **[Privacy Policy (v3)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
+- **[Terms and Conditions (v3)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
 - **[AG Desk Legal Hub](https://serviish.github.io/ag-desk-legal/)**
 
 © 2026 Ashish. All rights reserved.
