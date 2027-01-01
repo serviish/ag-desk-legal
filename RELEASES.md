@@ -10,10 +10,37 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 
 | Version Name | Version Code | Release Date | Track | Status | Policy / Terms Version |
 | --- | --- | --- | --- | --- | --- |
-| **1.3 (Beta 4)** | `4` | December 31, 2026 | Closed Testing (Beta) | Current | `4.0` |
+| **1.4 (Beta 5)** | `5` | January 1, 2027 | Closed Testing (Beta) | Current | `4.1` |
+| **1.3 (Beta 4)** | `4` | December 31, 2026 | Closed Testing (Beta) | Superseded | `4.0` |
 | **1.2 (Beta 3)** | `3` | December 31, 2026 | Internal Testing (Beta) | Superseded | `3` |
 | **1.1 (Beta 2)** | `2` | December 30, 2026 | Internal Testing (Beta) | Superseded | `2` |
 | **1.0 (Beta 1)** | `1` | December 30, 2026 | Internal Testing (Beta) | Superseded | `1` |
+
+---
+
+## Version 1.4 (Beta 5) — January 1, 2027
+
+- **Play Store Release Name:** `1.4 (Beta 5)`
+- **Version Name:** `1.4`
+- **Version Code:** `5`
+- **Track:** Closed Testing (Early-Access Beta)
+- **Policy / Terms Version:** `4.1`
+
+### Play Store Release Notes
+
+> Closed beta update (v1.4) with bug fixes and visual polish:
+>
+> - Improved theme colors and text readability in Sheet Review
+> - Fixed formula calculations displaying properly in Sheet Review and View mode
+> - Nearby Share fixes: single-device limit, 5-min idle pause with Resume, 4 GB limit & cleaner notifications
+> - Updated Privacy Policy and Terms & Conditions links (Version 4.1)
+>
+> Feedback: serviishofficial@gmail.com.
+
+### Summary
+
+- Bug fixes, readability improvements, and formula display fixes for Spreadsheets.
+- Minor editorial update to Privacy Policy & Terms & Conditions (**Version 4.1**, updated third-party reference links).
 
 ---
 
@@ -105,4 +132,4 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 
 ---
 
-© 2026 Ashish. All rights reserved.
+© 2026–2027 Ashish. All rights reserved.

@@ -16,8 +16,8 @@ Welcome to the official legal documentation page for **AG Desk** (Android packag
 
 ## Documents
 
-- **[Privacy Policy (v4.0)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)** — How AG Desk stores data locally, the anonymous daily `app-config.json` status check, optional Google Drive (`drive.file`) backup/sync, on-device Google ML Kit receipt OCR diagnostics, local clipboard copy & auto-clear verification, Play Data Safety summary, DPDP Act 2023 & international (GDPR/CCPA) coverage, and data deletion / revocation instructions.
-- **[Terms and Conditions (v4.0)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)** — Eligibility (18+ only), personal non-commercial license, remote read-only / status terms, non-financial / non-tax / non-government disclaimers, data-loss risks, feature evolution, acceptable use, export compliance, and liability limitations.
+- **[Privacy Policy (v4.1)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)** — How AG Desk stores data locally, the anonymous daily `app-config.json` status check, optional Google Drive (`drive.file`) backup/sync, on-device Google ML Kit receipt OCR diagnostics, local clipboard copy & auto-clear verification, Play Data Safety summary, DPDP Act 2023 & international (GDPR/CCPA) coverage, and data deletion / revocation instructions.
+- **[Terms and Conditions (v4.1)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)** — Eligibility (18+ only), personal non-commercial license, remote read-only / status terms, non-financial / non-tax / non-government disclaimers, data-loss risks, feature evolution, acceptable use, export compliance, and liability limitations.
 - **[Data Deletion Instructions](https://serviish.github.io/ag-desk-legal/DATA_DELETION.html)** — Step-by-step instructions to delete local data, remove optional Google Drive backups, revoke OAuth access, clear exported files, and request deletion of support emails, plus retention periods.
 - **[Release Notes & Version History](https://serviish.github.io/ag-desk-legal/RELEASES.html)** — Version numbers, release dates, tracks, and Play Store release notes for AG Desk releases.
 
@@ -30,7 +30,7 @@ Welcome to the official legal documentation page for **AG Desk** (Android packag
 | **Application Name** | AG Desk |
 | **Android Package ID** | `dev.aashishgahlawat.desk` |
 | **Developer / Data Fiduciary** | Ashish |
-| **Policy & Terms Version** | 4.0 (Effective December 31, 2026) |
+| **Policy & Terms Version** | 4.1 (Effective January 1, 2027) |
 | **Audience** | Strictly **18+ only** |
 | **Developer Backend / Ads** | No user accounts or ads in the current release (local-first; anonymous ≤1x/24h signed `app-config.json` check on GitHub Pages; optional Google Drive backup, encrypted Nearby Share, ML Kit OCR & Voice-to-Text) |
 | **Signed Status File** | [`app-config.json`](https://serviish.github.io/ag-desk-legal/app-config.json) (ECDSA P-256 signed static config) |
@@ -62,4 +62,4 @@ For full step-by-step instructions and retention details, see **[Data Deletion I
 
 ---
 
-© 2026 Ashish. All rights reserved.
+© 2026–2027 Ashish. All rights reserved.

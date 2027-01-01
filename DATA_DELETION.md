@@ -3,7 +3,7 @@
 **App Name:** AG Desk (`dev.aashishgahlawat.desk`)  
 **Developer:** Ashish  
 **Contact / Grievance Email:** `serviishofficial@gmail.com`  
-**Last Updated:** December 31, 2026
+**Last Updated:** January 1, 2027
 
 AG Desk is an offline-first Android app with **no user accounts, no sign-up flow, and no developer-operated databases or cloud servers**. Because all primary data lives on your device (or inside your personal Google Drive only if you enable optional backup/sync), **you can delete your data directly at any time** using the steps below.
 
@@ -35,12 +35,13 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 | Data Type | Where It Is Stored | How It Is Deleted | Retention Period |
 | --- | --- | --- | --- |
 | **Notes, sheets, diary, drawings, flowcharts, expenses, Vault files & entries** | On your device only (protected sections encrypted with SQLCipher / AES-256-GCM) | In-app delete + empty Trash, **Clear storage**, or **Uninstall** | Kept only on your device until you delete it |
+| **Sheet Review drafts & copied review images (non-protected sheets only)** | On your device only (`sheet_review_drafts_v1`, `filesDir/review_images/`; unencrypted; excluded from `.vault` backups) | **Done & Discard** in Review Sheet, **Clear storage**, or **Uninstall** | Kept locally until discarded, overwritten by a newer draft on the same workbook, or cleared |
 | **Cached `app-config.json` status, revision & policy acceptance state** | On your device only (non-personal metadata) | **Clear storage** or **Uninstall** | Kept locally until overwritten or cleared |
 | **Temporary decrypted view & export cache (`cacheDir/secure_view_tmp/`)** | On your device (private app cache) | Deleted after export completes, on session lock, next app startup, **Clear storage**, or **Uninstall** | Temporary (if force-killed mid-operation, cleared on next launch or cache wipe) |
 | **Optional Google Drive backups** | Your personal Google Drive (`AG Desk` folder) | Disconnect in app + delete the `AG Desk` folder in Google Drive + revoke OAuth access | Controlled solely by you in Google Drive |
 | **Manually exported files** | Your device’s Files / Gallery / chosen location | Delete manually via Files or Gallery app | Controlled solely by you |
 | **Optional ML Kit receipt OCR SDK diagnostics** | Handled by Google (device info, app info, per-installation IDs for diagnostics/analytics — **not** images or recognized text) | Not stored by developer; cannot be deleted by developer; governed by [Google’s Privacy Policy](https://policies.google.com/privacy) | Per Google’s retention policies |
-| **Anonymous `app-config.json` HTTP request logs (IP address)** | GitHub Pages CDN (no personal app data, files, or device IDs sent) | Not stored by developer; cannot be deleted by developer; governed by [GitHub’s Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement) | Per GitHub’s standard CDN log retention |
+| **Anonymous `app-config.json` HTTP request logs (IP address)** | GitHub Pages CDN (no personal app data, files, or device IDs sent) | Not stored by developer; cannot be deleted by developer; governed by [GitHub’s Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) | Per GitHub’s standard CDN log retention |
 | **Voluntary support / grievance emails** | Developer mailbox (`serviishofficial@gmail.com`) | Email `serviishofficial@gmail.com` to request deletion | Retained only as long as needed to resolve your request (or as required by applicable law) |
 
 ### Third-Party Diagnostics & CDN Logs (No Developer Access)
@@ -48,13 +49,13 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
   - *To stop future ML Kit diagnostics from AG Desk:* Avoid using the optional receipt OCR feature, or uninstall AG Desk.
   - *For existing data held by Google:* Use Google’s privacy controls and request options described in [Google’s Privacy Policy](https://policies.google.com/privacy) and [Google ML Kit Terms of Service](https://developers.google.com/ml-kit/terms).
 - **Android OS & Google Play diagnostics:** System-level crash/ANR or usage diagnostics operate independently outside AG Desk based on your device settings and [Google’s Privacy Policy](https://policies.google.com/privacy).
-- **GitHub Pages CDN logs (`app-config.json`):** When online, the app makes an anonymous check (at most once every 24 hours) sending no personal app data, files, or device IDs. Like any website, GitHub Pages’ CDN logs the connecting IP address. The developer has no access to these logs and cannot delete them on your behalf; they are governed by [GitHub’s Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
+- **GitHub Pages CDN logs (`app-config.json`):** When online, the app makes an anonymous check (at most once every 24 hours) sending no personal app data, files, or device IDs. Like any website, GitHub Pages’ CDN logs the connecting IP address. The developer has no access to these logs and cannot delete them on your behalf; they are governed by [GitHub’s Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ---
 
 ## Related Documents
-- **[Privacy Policy (v4.0)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
-- **[Terms and Conditions (v4.0)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
+- **[Privacy Policy (v4.1)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
+- **[Terms and Conditions (v4.1)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
 - **[AG Desk Legal Hub](https://serviish.github.io/ag-desk-legal/)**
 
-© 2026 Ashish. All rights reserved.
+© 2026–2027 Ashish. All rights reserved.
