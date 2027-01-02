@@ -3,7 +3,7 @@
 **App Name:** AG Desk (`dev.aashishgahlawat.desk`)  
 **Developer:** Ashish  
 **Contact / Grievance Email:** `serviishofficial@gmail.com`  
-**Last Updated:** January 1, 2027
+**Last Updated:** January 2, 2027
 
 AG Desk is an offline-first Android app with **no user accounts, no sign-up flow, and no developer-operated databases or cloud servers**. Because all primary data lives on your device (or inside your personal Google Drive only if you enable optional backup/sync), **you can delete your data directly at any time** using the steps below.
 
@@ -35,6 +35,7 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 | Data Type | Where It Is Stored | How It Is Deleted | Retention Period |
 | --- | --- | --- | --- |
 | **Notes, sheets, diary, drawings, flowcharts, expenses, Vault files & entries** | On your device only (protected sections encrypted with SQLCipher / AES-256-GCM) | In-app delete + empty Trash, **Clear storage**, or **Uninstall** | Kept only on your device until you delete it |
+| **Personal Range Calculator entries (`More → Monthly Calc`)** | Device memory (RAM) only — **not** written to disk or backups | Delete individual item, **Clear All**, **Move to Expenses / Convert to Sheet**, or close the app | Ephemeral (in-memory only until cleared or app exits) |
 | **Sheet Review drafts & copied review images (non-protected sheets only)** | On your device only (`sheet_review_drafts_v1`, `filesDir/review_images/`; unencrypted; excluded from `.vault` backups) | **Done & Discard** in Review Sheet, **Clear storage**, or **Uninstall** | Kept locally until discarded, overwritten by a newer draft on the same workbook, or cleared |
 | **Cached `app-config.json` status, revision & policy acceptance state** | On your device only (non-personal metadata) | **Clear storage** or **Uninstall** | Kept locally until overwritten or cleared |
 | **Temporary decrypted view & export cache (`cacheDir/secure_view_tmp/`)** | On your device (private app cache) | Deleted after export completes, on session lock, next app startup, **Clear storage**, or **Uninstall** | Temporary (if force-killed mid-operation, cleared on next launch or cache wipe) |
@@ -54,8 +55,8 @@ If you previously emailed `serviishofficial@gmail.com` for support, privacy ques
 ---
 
 ## Related Documents
-- **[Privacy Policy (v4.1)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
-- **[Terms and Conditions (v4.1)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
+- **[Privacy Policy (v4.2)](https://serviish.github.io/ag-desk-legal/PRIVACY_POLICY.html)**
+- **[Terms and Conditions (v4.2)](https://serviish.github.io/ag-desk-legal/TERMS_AND_CONDITIONS.html)**
 - **[AG Desk Legal Hub](https://serviish.github.io/ag-desk-legal/)**
 
 © 2026–2027 Ashish. All rights reserved.

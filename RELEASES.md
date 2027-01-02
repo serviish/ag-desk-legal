@@ -10,11 +10,40 @@ Back to **[Legal & Privacy Hub](https://serviish.github.io/ag-desk-legal/)**.
 
 | Version Name | Version Code | Release Date | Track | Status | Policy / Terms Version |
 | --- | --- | --- | --- | --- | --- |
-| **1.4 (Beta 5)** | `5` | January 1, 2027 | Closed Testing (Beta) | Current | `4.1` |
+| **1.5 (Beta 6)** | `6` | January 2, 2027 | Closed Testing (Beta) | Current | `4.2` |
+| **1.4 (Beta 5)** | `5` | January 1, 2027 | Closed Testing (Beta) | Superseded | `4.1` |
 | **1.3 (Beta 4)** | `4` | December 31, 2026 | Closed Testing (Beta) | Superseded | `4.0` |
 | **1.2 (Beta 3)** | `3` | December 31, 2026 | Internal Testing (Beta) | Superseded | `3` |
 | **1.1 (Beta 2)** | `2` | December 30, 2026 | Internal Testing (Beta) | Superseded | `2` |
 | **1.0 (Beta 1)** | `1` | December 30, 2026 | Internal Testing (Beta) | Superseded | `1` |
+
+---
+
+## Version 1.5 (Beta 6) — January 2, 2027
+
+- **Play Store Release Name:** `1.5 (Beta 6)`
+- **Version Name:** `1.5`
+- **Version Code:** `6`
+- **Track:** Closed Testing (Early-Access Beta)
+- **Policy / Terms Version:** `4.2`
+
+### Play Store Release Notes
+
+> Closed beta update (v1.5):
+>
+> - New Personal Range Calculator in More (e.g. monthly milk, newspaper, daily items)
+> - Live totals, collapsible cards, sorting & Clear All
+> - Convert 2+ items to a monthly Sheet or move items individually to Expenses
+> - Optional End Date support in Expenses for personal multi-day entries
+> - Updated Help and Privacy Policy / Terms (Version 4.2)
+>
+> Feedback: serviishofficial@gmail.com.
+
+### Summary
+
+- Added a personal, in-memory Range Calculator under **More** with live inclusive day counts, Sheet conversion (for 2+ entries), and Move to Expense support.
+- Added optional End Date support on personal expense entries.
+- Updated Help guides and Privacy Policy / Terms & Conditions (**Version 4.2**).
 
 ---
 
